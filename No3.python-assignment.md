@@ -14,7 +14,6 @@ import matplotlib.pyplot as plt
 
 from sklearn import datasets,linear_model
 
-
 #Loading the dataset
 dataset=datasets.load_boston()
 
