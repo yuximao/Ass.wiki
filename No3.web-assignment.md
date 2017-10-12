@@ -54,5 +54,8 @@ main code:
 ![](https://github.com/yuximao/Ass/blob/master/WIKI%20picture/w32.png)
 ![](https://github.com/yuximao/Ass/blob/master/WIKI%20picture/w33.png)
 
+The api information are from twitter.
+I download them and save as a json fild.
+
 result:
 ![](https://github.com/yuximao/Ass/blob/master/WIKI%20picture/w-3-3.png)
