@@ -1,3 +1,4 @@
+### We are already have the Login page before, so I just put the news part:
 # The main code:
 ## The Layout:
 ### Using a Spinner here to shows the select of types of news, and shows the news at the under`s TextView part.
