@@ -238,11 +238,19 @@ public class UrlUtil {
         }
 ## The result:
 
+
 (The Api was from a CHINESE news webside, so they are all Chinese... because its more easier for me to use api in Chinese )
+
 We can check the news here:
+
+
 ![](https://github.com/yuximao/Ass/blob/master/WIKI%20picture/a2%201.png)
+
 And in there, we can select the different of new:
+
 ![](https://github.com/yuximao/Ass/blob/master/WIKI%20picture/a2%202.png)
+
 To choose one of that, Then we can get the news that we just choode before.
+
 ![](https://github.com/yuximao/Ass/blob/master/WIKI%20picture/a2%203.png)
 
