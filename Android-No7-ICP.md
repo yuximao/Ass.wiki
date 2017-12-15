@@ -11,4 +11,8 @@ Then you can select data and time of the calendar:
 
 Then just add the personal schedule:
 
+
 ![](https://github.com/yuximao/Ass/blob/master/WIKI%20picture/icp3.png)
+
+
+Then your schedule will be saved in the calendar
